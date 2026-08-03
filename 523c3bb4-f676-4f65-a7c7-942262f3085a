@@ -1,0 +1,17 @@
+import { redirect } from "next/navigation";
+import { getSession } from "@/lib/session";
+import Sidebar from "@/components/dashboard/Sidebar";
+
+export default async function DashboardLayout({ children }: { children: React.ReactNode }) {
+  const session = await getSession();
+  if (!session) redirect("/login");
+
+  return (
+    <div className="min-h-screen">
+      <Sidebar user={session} />
+      <main className="px-4 py-8 md:pl-72">
+        <div className="mx-auto max-w-6xl">{children}</div>
+      </main>
+    </div>
+  );
+}

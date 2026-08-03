@@ -1,0 +1,10 @@
+{
+  "name": "Raksha Bandhan — A Bond Beyond Words",
+  "short_name": "Rakhi Bond",
+  "description": "A cinematic gift dedicated by Akash Bhai & Banti Bhai to their beloved sisters.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04020a",
+  "theme_color": "#04020a",
+  "icons": []
+}
